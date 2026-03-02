@@ -1,11 +1,12 @@
 Banfield Hospital Locations – Enterprise Web Data Extraction Pipeline
-📌 Project Summary
 
+📌 Project Summary
 • This project implements a production-style web data extraction pipeline built using Python to collect structured hospital location data from the Banfield Pet Hospital website.
 
 • The automation system navigates a hierarchical website structure, extracts business information, parses structured metadata (JSON-LD), and generates a clean analytics-ready dataset exported to Excel.
 
 • The solution demonstrates real-world web automation engineering practices, including session management, resilient parsing strategies, structured data mining, and scalable scraping architecture.
+
 
 🏗️ System Architecture
 Directory Page (Hospitals by State)
@@ -34,12 +35,14 @@ Directory Page (Hospitals by State)
 • Fault-tolerant automation
 • Production-ready Python scripting
 
+
 📊 Extracted Data Fields
 Hospital Name
 Hospital URL
 Address
 Phone Number
 Latitude
+
 
 🚀 Execution Guide
 Install Dependencies
